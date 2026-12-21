@@ -1,0 +1,23 @@
+{
+  "architecture": {
+    "subtitle": "One concept. Three AI perspectives. One tested architecture.",
+    "title": "Multi-Task Fine-Tuning"
+  },
+  "candidate_id": "C2",
+  "certification": "independently reviewed",
+  "certified": false,
+  "changes_made": [
+    "Provide a detailed explanation of the Multi-Task Fine-Tuning architecture, including how it addresses the problem of balancing competing enterprise tasks.",
+    "Include specific components, interfaces, and failure handling mechanisms that are part of the architecture."
+  ],
+  "headline": "Multi-Task Fine-Tuning architecture",
+  "implementation_plan": {},
+  "linkedin_post": "",
+  "specification": {
+    "approaches": [],
+    "chosen": "Componentized pipeline",
+    "problem": "Balance competing enterprise tasks."
+  },
+  "takeaway": "",
+  "validation_method": "External peer scores only (no self-scoring). Average of two anonymous reviews. Blockers for unsupported claims, fabricated references, critical security flaws. Agreement among reviewers alone does not establish correctness."
+}

@@ -1,0 +1,32 @@
+flowchart LR
+  1["Pre-trained Model"]
+  2["Task A"]
+  3["Task B"]
+  4["Task C"]
+  5["Shared Parameters"]
+  6["Task-Specific Parameters"]
+  1 -->|Initialize shared parameters| 5
+  1 -->|Initialize task-specific parameters| 6
+  5 -->|Fine-tune for Task A| 2
+  5 -->|Fine-tune for Task B| 3
+  5 -->|Fine-tune for Task C| 4
+  6 -->|Task A specific adjustments| 2
+  6 -->|Task B specific adjustments| 3
+  6 -->|Task C specific adjustments| 4
+
+flowchart TB
+  subgraph happy [Happy path]
+    h_1["Pre-trained Model"]
+    h_2["Task A"]
+    h_3["Task B"]
+    h_4["Task C"]
+    h_5["Shared Parameters"]
+    h_6["Task-Specific Parameters"]
+    h_1 --> h_2
+    h_2 --> h_3
+    h_3 --> h_4
+    h_4 --> h_5
+    h_5 --> h_6
+  end
+  fail["Failure / abstain"]
+  h_6 -.-> fail

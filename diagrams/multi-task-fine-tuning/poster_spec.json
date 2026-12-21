@@ -1,0 +1,78 @@
+{
+  "boxes": [
+    {
+      "detail": "Base model trained on large-scale data.",
+      "id": "1",
+      "label": "Pre-trained Model"
+    },
+    {
+      "detail": "Specific task fine-tuning with task-specific data.",
+      "id": "2",
+      "label": "Task A"
+    },
+    {
+      "detail": "Another task fine-tuning with different data.",
+      "id": "3",
+      "label": "Task B"
+    },
+    {
+      "detail": "Additional task fine-tuning with its own dataset.",
+      "id": "4",
+      "label": "Task C"
+    },
+    {
+      "detail": "Parameters shared across all tasks for generalization.",
+      "id": "5",
+      "label": "Shared Parameters"
+    },
+    {
+      "detail": "Parameters unique to each task for specialization.",
+      "id": "6",
+      "label": "Task-Specific Parameters"
+    }
+  ],
+  "flows": [
+    {
+      "from": "1",
+      "label": "Initialize shared parameters",
+      "to": "5"
+    },
+    {
+      "from": "1",
+      "label": "Initialize task-specific parameters",
+      "to": "6"
+    },
+    {
+      "from": "5",
+      "label": "Fine-tune for Task A",
+      "to": "2"
+    },
+    {
+      "from": "5",
+      "label": "Fine-tune for Task B",
+      "to": "3"
+    },
+    {
+      "from": "5",
+      "label": "Fine-tune for Task C",
+      "to": "4"
+    },
+    {
+      "from": "6",
+      "label": "Task A specific adjustments",
+      "to": "2"
+    },
+    {
+      "from": "6",
+      "label": "Task B specific adjustments",
+      "to": "3"
+    },
+    {
+      "from": "6",
+      "label": "Task C specific adjustments",
+      "to": "4"
+    }
+  ],
+  "subtitle": "One concept. Three AI perspectives. One tested architecture.",
+  "title": "Multi-Task Fine-Tuning"
+}
